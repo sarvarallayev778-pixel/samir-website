@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Anti-stress Help — myID</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+<div class="logo">
+<svg viewBox="0 0 100 100" width="48" height="48" aria-hidden="true">
+<defs>
+<linearGradient id="g" x1="0" x2="1">
+<stop offset="0" stop-color="#7af" />
+<stop offset="1" stop-color="#4fc3f7" />
+</linearGradient>
+</defs>
+<circle cx="50" cy="50" r="40" fill="url(#g)" />
+<text x="50" y="57" font-size="34" text-anchor="middle" fill="white" font-family="sans-serif">W</text>
+</svg>
+</div>
+</header>
+
+
+<main class="stage">
+<div class="blobs" aria-hidden="true">
+<span class="blob b1"></span>
+<span class="blob b2"></span>
+<span class="blob b3"></span>
+</div>
+
+
+<section class="center-card">
+<h1 class="title">HELP center</h1>
+<p class="subtitle">Nafas oling, dam oling — va kerakli tugmani bosing.</p>
+
+
+<div class="btn-row">
+<a href="https://t.me/help_center_site" target="_blank"><button style="color:yellow;" class="fancy-btn" id="helpStudents">Masofaviy studentlarga yordam</button></a>
+<a href="https://t.me/help_center_site" target="_blank"><button style="color:red;" class="fancy-btn" id="myID">myID</button></a>
+<a href="https://t.me/help_center_site" target="_blank"><button style="color:white;" class="fancy-btn danger" id="emergency">HTML va CSS tillariga yordam</button></a>
+</div>
+
+
+<p class="hint">Tugmalarga bosganda kichik oynalar ochiladi.</p>
+</section>
+</main>
+
+
+<footer class="callbar">
+<a href="https://t.me/samir_f4" target="_blank"><button style="color: yellow;" id="callCenterBtn" class="call-btn">Call Center</button> </a>
+<div  id="phoneReveal" class="phone-reveal">+998 93 406 82 80</div>
+</footer>
+
+
+<div id="modal" class="modal" aria-hidden="true">
+<div class="modal-content">
+<button class="modal-close" id="modalClose">✕</button>
+<div id="modalBody"></div>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
